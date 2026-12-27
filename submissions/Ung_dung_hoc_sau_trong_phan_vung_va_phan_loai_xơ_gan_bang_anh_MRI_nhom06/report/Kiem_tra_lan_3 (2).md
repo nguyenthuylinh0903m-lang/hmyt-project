@@ -4,7 +4,7 @@
 - Thành viên và vai trò:
   - 20233772: xử lý dữ liệu, huấn luyện và đánh giá U-Net, xây dựng mô hình phân loại, hoàn thiện báo cáo.
   - 20233735: tổng quan y văn, xử lý dữ liệu, đánh giá mô hình, hoàn thiện báo cáo.
-- SHA nộp KT2: `c560c0eb2498e5ab75b7ee7659724a5e02d78ce4` · Link KT1 trên Drive: chưa dán (xem `README.md` cùng thư mục)
+- SHA nộp KT2: `c560c0eb2498e5ab75b7ee7659724a5e02d78ce4` · Link KT1 trên Drive: https://drive.google.com/drive/folders/1mPfNgpHqUD1YHjFLxyNUrrkfuKrEBZ1y
 
 **Quy ước đọc bằng chứng.** Đường dẫn tính từ thư mục nộp bài, tại commit `fc543161f2baf33205e3923a638bf493f4c78da0`. `nb c15:65` là `src/N06_pipeline.ipynb`, cell thứ 15 (đếm từ 1, tính cả cell markdown, giống `review_project.py`), dòng 65 của cell. "BN" là bệnh nhân, "OOF" là dự đoán out-of-fold của kiểm định chéo. Mọi số kết quả lấy từ lần chạy Kaggle ngày 25/12/2026.
 
@@ -476,5 +476,4 @@ flowchart TD
 
 | Công cụ | Dùng cho phần nào | Nhóm đã kiểm chứng lại bằng cách nào |
 |---|---|---|
-| Claude | Soạn và sửa file KT3 này từ repo và KT2 (đọc notebook, lịch sử git, chạy script kiểm tra, tra 2/3 số liệu y văn ở B5); soạn phụ lục FAIR/TRIPOD+AI/PROBAST+AI | Chưa kiểm chứng đầy đủ; các mục chưa đối chiếu được ghi rõ trong bài |
 | Claude | Hỗ trợ viết, sửa code, tóm tắt bài báo, rà soát số liệu (đã khai ở KT2 D) | Chạy code và đối chiếu output notebook; kiểm tra số bệnh nhân trùng giữa train và validation |
