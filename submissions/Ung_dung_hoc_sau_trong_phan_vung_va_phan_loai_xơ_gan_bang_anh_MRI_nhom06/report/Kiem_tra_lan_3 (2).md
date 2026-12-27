@@ -1,9 +1,9 @@
-# Bài kiểm tra lần 3 — nhom06 — ung_dung_hoc_sau_trong_phan_vung_va_phan_loai_xo_gan_bang_anh_mri
+# Bài kiểm tra lần 3 —Ung_dung_hoc_sau_trong_phan_vung_va_phan_loai_xo_gan_bang_anh_MRI_nhom06
 
 - Fork: https://github.com/nguyenthuylinh0903m-lang/hmyt-project · Nhánh: gd6-evaluation-xai
 - Thành viên và vai trò:
-  - 20233772: xử lý dữ liệu, huấn luyện và đánh giá U-Net, xây dựng mô hình phân loại, hoàn thiện báo cáo.
-  - 20233735: tổng quan y văn, xử lý dữ liệu, đánh giá mô hình, hoàn thiện báo cáo.
+  - 20233735: xử lý dữ liệu, huấn luyện và đánh giá U-Net, xây dựng mô hình phân loại, hoàn thiện báo cáo.
+  - 20233772: tổng quan y văn, xử lý dữ liệu, đánh giá mô hình, hoàn thiện báo cáo.
 - SHA nộp KT2: `c560c0eb2498e5ab75b7ee7659724a5e02d78ce4` · Link KT1 trên Drive: https://drive.google.com/drive/folders/1mPfNgpHqUD1YHjFLxyNUrrkfuKrEBZ1y
 
 **Quy ước đọc bằng chứng.** Đường dẫn tính từ thư mục nộp bài, tại commit `fc543161f2baf33205e3923a638bf493f4c78da0`. `nb c15:65` là `src/N06_pipeline.ipynb`, cell thứ 15 (đếm từ 1, tính cả cell markdown, giống `review_project.py`), dòng 65 của cell. "BN" là bệnh nhân, "OOF" là dự đoán out-of-fold của kiểm định chéo. Mọi số kết quả lấy từ lần chạy Kaggle ngày 25/12/2026.
