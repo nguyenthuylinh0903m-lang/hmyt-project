@@ -1,0 +1,12 @@
+# Hồ sơ bài kiểm tra
+
+Thư mục lưu trữ 3 bài kiểm tra của nhóm, bao gồm bản nộp gốc và thông tin xác minh tương ứng.
+
+## Danh mục bài kiểm tra
+
+| Bài | File | Ngày nộp gốc | Nơi nộp gốc | SHA / link gốc | Ghi chú |
+|---|---|---|---|---|---|
+| KT1 | `kiem_tra_lan_1.pdf` | 25/10 | MS Teams + Drive `02 Report/` | https://drive.google.com/drive/folders/1mPfNgpHqUD1YHjFLxyNUrrkfuKrEBZ1y | 
+| KT2 | `kiem_tra_lan_2.md` | 09/11 | Fork, nhánh `gd5-proposed-model` | c560c0eb2498e5ab75b7ee7659724a5e02d78ce4 | 
+| KT3 | `kiem_tra_lan_3.md` | 28/12 | Fork, nhánh `gd6-evaluation-xai` | fe7f59785763539d21cf97aee0f72582e6a58033 |
+
